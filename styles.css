@@ -1,5 +1,6 @@
 * {
     font-family: monospace;
+    /* outline: 2px solid yellow; */
 }
 
 body {
@@ -9,4 +10,27 @@ body {
 
 a {
     color: aquamarine;
+}
+
+#navbar {
+    display: flex;
+}
+
+.nav-button {
+    flex: 1;
+    background-color: salmon;
+    border: 2px solid sienna;
+}
+
+.nav-button a {
+    color: white;
+}
+
+#void-button {
+    background-color: black;
+    border: 2px solid black;
+}
+
+#void-button a {
+    color: darkslategray;
 }
