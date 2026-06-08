@@ -6,7 +6,6 @@
 body {
     color: white;
     background-color: slateblue;
-    margin: 0
 }
 
 a {
@@ -19,6 +18,7 @@ header {
     align-items: center;
     background-color: darkblue;
     border-bottom: 2px solid yellow;
+    margin: -8px -8px 8px -8px;
     padding: 8px;
 }
 
@@ -47,6 +47,56 @@ header {
     color: darkslategray;
 }
 
-.content-wrapper {
-    margin: 16px;
+#homepage {
+    display: flex;
+    gap: 8px;
+}
+
+.main-content {
+    flex: 3;
+}
+
+.sidebar {
+    flex: 1;
+}
+
+.main-content, .sidebar {
+    border: 4px solid slategrey;
+    border-radius: 8px;
+    padding: 4px;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content div, .sidebar div {
+    border: 2px solid slategrey;
+    border-radius: 8px;
+    padding: 4px;
+    flex: auto;
+    gap: 8px;
+}
+
+.two-column-list {
+    column-count: 2;
+}
+
+.two-column-list li {
+    break-inside: avoid;
+}
+
+.searchbar {
+    display: flex;
+    border: 0px;
+}
+
+.searchbar input {
+    flex: 1;
+}
+.searchbar button {
+    background-color: navy;
+    border: 2px solid steelblue;
+}
+
+.searchbar button a {
+    color: white;
 }
